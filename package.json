@@ -50,7 +50,7 @@
     "release": "unbuild && npm publish"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "eslint": "^10.16.0",
     "prettier": "^3.10.2",
     "typescript": "^7.0.2",
